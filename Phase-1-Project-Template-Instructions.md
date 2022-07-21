@@ -7,10 +7,12 @@ Below is a list of the contents of this repository. Instructions for using them 
 ```
 ├── .git                        <-- A hidden directory that allows Git to work by tracking changes
 ├── images                      <-- A directory for you to add images, including finished visualizations
-│   └── .keep                   <-- A hidden file to preserve the images directory. You can delete this after adding images
+│   └── .keep                   <-- A hidden file to preserve the images directory. You can delete this 
+│                                   after adding images          
 ├── notebooks                   <-- A directory for Jupyter Notebook (.ipynb) files
-│   ├── exploratory.ipynb       <-- A notebook for messy, exploratory work. If you are doing a group project, we
-│   │                               recommend that you create one of these for each group member to avoid merge conflicts
+│   ├── exploratory.ipynb       <-- A notebook for messy, exploratory work. If you are doing a group 
+│   │                               project, we recommend that you create one of these for each group
+│   │                               member to avoid merge conflicts
 │   └── final.ipynb             <-- A notebook for your final work (data science audience)
 ├── zippedData                  <-- A directory containing zipped (compressed) data for your project
 │   ├── bom.movie_gross.csv.gz
@@ -27,14 +29,15 @@ Below is a list of the contents of this repository. Instructions for using them 
 
 ### Use This Template to Create a New Repository
 
-**For a group project**, have only one team member do these steps:
+If you are completing the project independently, complete the steps below. For a group project, only _one team member_ should do these steps:
 
-1. Navigate to the main page of this repository, and click "Use this template"
-2. Set the owner of the new repository to be your GitHub account
-3. Type a _descriptive_ name for your new repository
-   - This name should refer to the project topic. For example, "Microsoft-Movie-Analysis" is better than "Project-1"
-4. Set the repository visibility to Public
-5. Click "Create repository from template"
+1. Navigate to the **<>Code** page of this repository
+2. Click the green **"Use this template"** button
+3. Set the owner of the new repository to be your GitHub account
+4. Type a _descriptive_ name for your new repository
+   - For example, "Microsoft-Movie-Analysis" is better than "Project-1"
+5. Set the repository visibility to **Public**
+6. Click **"Create repository from template"**
 
 You can also see a version of these instructions directly from Github [here](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template#creating-a-repository-from-a-template).
 
